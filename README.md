@@ -153,3 +153,8 @@ with the reference model and cover synthesis end to end. Tests labeled
 MIT, see [LICENSE](LICENSE). Code adapted from Gufo, OmniVoice, Hugging Face
 transformers, pydub and torchaudio is listed in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+This is an independent community project, not affiliated with or endorsed
+by the OmniVoice authors (k2-fsa, Xiaomi), Boson AI or AMD. Model, product
+and company names belong to their owners and only identify the models and
+hardware the extension supports.
