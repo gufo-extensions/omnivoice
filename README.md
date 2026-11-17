@@ -4,7 +4,7 @@ A community [Gufo](https://github.com/gufo-org/gufo) extension for
 [OmniVoice](https://github.com/k2-fsa/OmniVoice), k2-fsa's massively
 multilingual zero-shot text-to-speech model, on AMD Strix Halo (`gfx1151`).
 
-> **Status:** 0.2.0 builds against Gufo 0.34.0 (extension API 0.3).
+> **Status:** 0.2.1 builds against Gufo 0.35.0 (extension API 0.3).
 > Speech synthesis runs through
 > `gufo serve tts` with an automatic voice, voice design and voice cloning.
 > See [quality](docs/models/omnivoice/QUALITY.md),
@@ -32,11 +32,15 @@ supported.
 The weights aren't part of this repository. OmniVoice's weights are published
 under CC-BY-NC-4.0 and its audio tokenizer under the Boson Higgs Audio 2
 Community License; read both before you download them.
+`gufo model install omnivoice` downloads the six files the provider loads at
+the revision the extension was tested with (`c5fdb5cc`) and checks their
+SHA-256 against `models.lock.json`; `--model omnivoice` then names the
+installed directory.
 
 ## Use
 
 ```sh
-MODEL=/models/OmniVoice   # the Hugging Face directory
+MODEL=/models/OmniVoice   # the Hugging Face directory, or omnivoice once installed
 gufo serve tts --model "$MODEL" \
   --voice anna=/voices/anna.wav --voice-text anna=/voices/anna.txt --voice-lang anna=de
 ```
@@ -135,12 +139,17 @@ with the reference model and cover synthesis end to end. Tests labeled
 
 | Extension | Gufo | Extension API |
 | --- | --- | --- |
+| 0.2.1 | `0260e116` (0.35.0) | 0.3.20 |
 | 0.2.0 | `2845939b` (0.34.0) | 0.3.2 |
 | 0.1.1 | `0e2de43e` | 0.2.25 |
 | 0.1.0 | `5f9612c3` | 0.2.16 |
 
 ## Release history
 
+- 0.2.1 (2026-11-18): `flake.nix` pins Gufo 0.35.0 (`0260e116`); the
+  tests and Gufo's TTS suite pass on it. `gufo model install omnivoice`
+  installs the tested weights. The extension's code is unchanged and still
+  builds against Gufo 0.34.0, which ignores the model list.
 - 0.2.0 (2026-11-13): builds against Gufo 0.34.0 (`2845939b`) with
   extension API 0.3; Gufo releases with API 0.2 (0.33 and earlier) no longer
   accept it. The extension's code is unchanged.
