@@ -6,8 +6,9 @@ Gufo's functional TTS suite. Measured November 9, 2026, with extension 0.1.0
 on Gufo `5f9612c3`, on k2-fsa/OmniVoice's Hugging Face files at `c5fdb5cc`.
 With 0.1.1 on Gufo `0e2de43e` (November 10), 0.2.0 on Gufo 0.34.0
 (`2845939b`, extension API 0.3; November 13), 0.2.1 on Gufo 0.35.0
-(`0260e116`; November 17) and 0.2.2 on Gufo 0.36.0 (`4a7d8c6d`; November
-24) the 13 tests and the suite's `base` variant pass unchanged.
+(`0260e116`; November 17), 0.2.2 on Gufo 0.36.0 (`4a7d8c6d`; November 24)
+and 0.2.3 on Gufo 0.37.0 (`684b716a`; November 26) the 13 tests and the
+suite's `base` variant pass unchanged.
 
 ## Against the reference implementation
 
