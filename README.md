@@ -4,7 +4,7 @@ A community [Gufo](https://github.com/gufo-org/gufo) extension for
 [OmniVoice](https://github.com/k2-fsa/OmniVoice), k2-fsa's massively
 multilingual zero-shot text-to-speech model, on AMD Strix Halo (`gfx1151`).
 
-> **Status:** 0.2.3 builds against Gufo 0.37.0 (extension API 0.3).
+> **Status:** 0.2.4 builds against Gufo 0.41.0 (extension API 0.3).
 > Speech synthesis runs through
 > `gufo serve tts` with an automatic voice, voice design and voice cloning.
 > See [quality](docs/models/omnivoice/QUALITY.md),
@@ -139,6 +139,7 @@ with the reference model and cover synthesis end to end. Tests labeled
 
 | Extension | Gufo | Extension API |
 | --- | --- | --- |
+| 0.2.4 | `06aea4c2` (0.41.0) | 0.3.76 |
 | 0.2.3 | `684b716a` (0.37.0) | 0.3.47 |
 | 0.2.2 | `4a7d8c6d` (0.36.0) | 0.3.42 |
 | 0.2.1 | `0260e116` (0.35.0) | 0.3.20 |
@@ -148,6 +149,9 @@ with the reference model and cover synthesis end to end. Tests labeled
 
 ## Release history
 
+- 0.2.4 (2026-12-09): `flake.nix` pins Gufo 0.41.0 (`06aea4c2`); the
+  tests and Gufo's TTS suite pass on it, and so does the registry's 0.2.3
+  installed by name as a module. The extension's code is unchanged.
 - 0.2.3 (2026-11-26): `flake.nix` pins Gufo 0.37.0 (`684b716a`); the
   tests and Gufo's TTS suite pass on it. The extension's code is unchanged.
 - 0.2.2 (2026-11-24): `flake.nix` pins Gufo 0.36.0 (`4a7d8c6d`); the
